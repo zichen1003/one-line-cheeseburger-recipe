@@ -1,5 +1,11 @@
 # One-Line Cheeseburger Recipe
 
+![make.fun](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27.svg)
+![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/zichen1003/one-line-cheeseburger-recipe/rank.svg)
+![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/zichen1003/one-line-cheeseburger-recipe/reward.svg)
+
+Bounty: [make.fun bounty](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
+
 A tiny program that writes one line (at most 160 characters) with a
 McDonald's-style cheeseburger recipe to `/output/entry.txt`:
 
